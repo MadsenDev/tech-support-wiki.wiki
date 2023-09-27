@@ -2,12 +2,18 @@
 
 ## Table of Contents
 
-1. [Overview](#overview)
-2. [Categories](#categories)
-3. [Guides](#guides)
-4. [Languages](#languages)
-5. [Tags](#tags)
-6. [Users](#users)
+1.  [Overview](#overview)
+2.  [Categories](#categories)
+3.  [Guides](#guides)
+4.  [Languages](#languages)
+5.  [Tags](#tags)
+6.  [Users](#users)
+7.  [Permissions](#permissions)
+8.  [Rank Permissions](#rank-permissions)
+9.  [Ranks](#ranks)
+10. [Settings](#settings)
+11. [Themes](#themes)
+12. [Theme Options](#theme-options)
 
 ---
 
@@ -270,7 +276,7 @@ This API provides access to resources for the Tech Support Wiki, including categ
 
 - **Endpoint**: `/api/users/update.php`
 - **Method**: `POST`
-- **Request Body**: 
+- **Data Params**: 
   ```json
   {
     "id": "int",
@@ -283,7 +289,7 @@ This API provides access to resources for the Tech Support Wiki, including categ
 
 - **Endpoint**: `/api/users/delete.php`
 - **Method**: `POST`
-- **Request Body**: 
+- **Data Params**: 
   ```json
   {
     "id": "int"
@@ -294,7 +300,7 @@ This API provides access to resources for the Tech Support Wiki, including categ
 
 - **Endpoint**: `/api/users/login.php`
 - **Method**: `POST`
-- **Request Body**: 
+- **Data Params**: 
   ```json
   {
     "username": "string",
@@ -311,7 +317,7 @@ This API provides access to resources for the Tech Support Wiki, including categ
 
 - **Endpoint**: `/api/users/reset_password.php`
 - **Method**: `POST`
-- **Request Body**: 
+- **Data Params**: 
   ```json
   {
     "email": "string"
@@ -326,7 +332,7 @@ This API provides access to resources for the Tech Support Wiki, including categ
 
 - **Endpoint**: `/api/permissions/create.php`
 - **Method**: `POST`
-- **Request Body**: 
+- **Data Params**: 
   ```json
   {
     "name": "string",
@@ -349,7 +355,7 @@ This API provides access to resources for the Tech Support Wiki, including categ
 
 - **Endpoint**: `/api/permissions/update.php`
 - **Method**: `POST`
-- **Request Body**: 
+- **Data Params**: 
   ```json
   {
     "id": "int",
@@ -362,7 +368,7 @@ This API provides access to resources for the Tech Support Wiki, including categ
 
 - **Endpoint**: `/api/permissions/delete.php`
 - **Method**: `POST`
-- **Request Body**: 
+- **Data Params**: 
   ```json
   {
     "id": "int"
@@ -377,7 +383,7 @@ This API provides access to resources for the Tech Support Wiki, including categ
 
 - **Endpoint**: `/api/permissions/rank_permissions/create.php`
 - **Method**: `POST`
-- **Request Body**: 
+- **Data Params**:  
   ```json
   {
     "rank_id": "int",
@@ -394,7 +400,7 @@ This API provides access to resources for the Tech Support Wiki, including categ
 
 - **Endpoint**: `/api/permissions/rank_permissions/update.php`
 - **Method**: `POST`
-- **Request Body**: 
+- **Data Params**: 
   ```json
   {
     "rank_id": "int",
@@ -406,7 +412,7 @@ This API provides access to resources for the Tech Support Wiki, including categ
 
 - **Endpoint**: `/api/permissions/rank_permissions/delete.php`
 - **Method**: `POST`
-- **Request Body**: 
+- **Data Params**: 
   ```json
   {
     "rank_id": "int",
@@ -422,7 +428,7 @@ This API provides access to resources for the Tech Support Wiki, including categ
 
 - **Endpoint**: `/api/ranks/create.php`
 - **Method**: `POST`
-- **Request Body**: 
+- **Data Params**: 
   ```json
   {
     "title": "string"
@@ -438,7 +444,7 @@ This API provides access to resources for the Tech Support Wiki, including categ
 
 - **Endpoint**: `/api/ranks/update.php`
 - **Method**: `POST`
-- **Request Body**: 
+- **Data Params**: 
   ```json
   {
     "id": "int",
@@ -450,7 +456,7 @@ This API provides access to resources for the Tech Support Wiki, including categ
 
 - **Endpoint**: `/api/ranks/delete.php`
 - **Method**: `POST`
-- **Request Body**: 
+- **Data Params**: 
   ```json
   {
     "id": "int"
@@ -465,7 +471,7 @@ This API provides access to resources for the Tech Support Wiki, including categ
 
 - **Endpoint**: `/api/settings/create.php`
 - **Method**: `POST`
-- **Request Body**: 
+- **Data Params**: 
   ```json
   {
     "name": "string",
@@ -488,7 +494,7 @@ This API provides access to resources for the Tech Support Wiki, including categ
 
 - **Endpoint**: `/api/settings/update.php`
 - **Method**: `POST`
-- **Request Body**: 
+- **Data Params**: 
   ```json
   {
     "id": "int",
@@ -501,7 +507,7 @@ This API provides access to resources for the Tech Support Wiki, including categ
 
 - **Endpoint**: `/api/settings/delete.php`
 - **Method**: `POST`
-- **Request Body**: 
+- **Data Params**: 
   ```json
   {
     "id": "int"
@@ -516,7 +522,7 @@ This API provides access to resources for the Tech Support Wiki, including categ
 
 - **Endpoint**: `/api/themes/create.php`
 - **Method**: `POST`
-- **Request Body**: 
+- **Data Params**: 
   ```json
   {
     "title": "string",
@@ -539,7 +545,7 @@ This API provides access to resources for the Tech Support Wiki, including categ
 
 - **Endpoint**: `/api/themes/update.php`
 - **Method**: `POST`
-- **Request Body**: 
+- **Data Params**: 
   ```json
   {
     "id": "int",
@@ -552,7 +558,7 @@ This API provides access to resources for the Tech Support Wiki, including categ
 
 - **Endpoint**: `/api/themes/delete.php`
 - **Method**: `POST`
-- **Request Body**: 
+- **Data Params**: 
   ```json
   {
     "id": "int"
@@ -567,7 +573,7 @@ This API provides access to resources for the Tech Support Wiki, including categ
 
 - **Endpoint**: `/api/themes/options/create.php`
 - **Method**: `POST`
-- **Request Body**: 
+- **Data Params**: 
   ```json
   {
     "label": "string",
@@ -592,7 +598,7 @@ This API provides access to resources for the Tech Support Wiki, including categ
 
 - **Endpoint**: `/api/themes/options/update.php`
 - **Method**: `POST`
-- **Request Body**: 
+- **Data Params**: 
   ```json
   {
     "id": "int",
@@ -607,7 +613,7 @@ This API provides access to resources for the Tech Support Wiki, including categ
 
 - **Endpoint**: `/api/themes/options/delete.php`
 - **Method**: `POST`
-- **Request Body**: 
+- **Data Params**: 
   ```json
   {
     "id": "int"
